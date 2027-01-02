@@ -4,7 +4,7 @@
 Yang diganti cuma isinya (video, voice, teks, sfx,logo, backsound ) sesuai konten baru.
 Kalau tulisan di bawah beda sama video acuan, ikuti video acuan. Video referensi lain diabaikan.
 Panjang tiap segmen mengikuti narasi. Potong bagian yang diam, jangan mengulang kejadian seolah-olah kejadian baru.
-Transisi angka (acuan video referensi)
+Transisi angka (acuan video referensi).jangan lupa pas transisi angka masuk ,masukan sfx woosh.
 Urutan timeline
 
 1. Opening: cuplikan momen paling seru (2–3 detik) + kalimat pembuka.
